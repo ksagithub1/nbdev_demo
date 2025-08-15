@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbdev_demo"
+  site-url: "https://ksagithub1.github.io/nbdev_demo"
+  description: "Making a demo repository for nbdev"
+  repo-branch: main
+  repo-url: "https://github.com/ksagithub1/nbdev_demo"
